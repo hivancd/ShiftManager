@@ -1,0 +1,14 @@
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+td {
+    border: 1px solid #ccc;
+    vertical-align: top;
+    height: 100px;
+}
+
+.date {
+    font-weight: bold;
+}
